@@ -563,7 +563,7 @@
       <!-- Project 5 : Timeless Wisdom Library -->
       <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col md:col-span-2">
         <div class="grid md:grid-cols-2">
-          <div class="gallery img-zoom-wrap h-48 md:h-full relative" data-gallery="library" data-current="0">
+          <div class="gallery img-zoom-wrap aspect-video relative" data-gallery="library" data-current="0">
             <img data-slide src="assets/library-1.png" alt="Timeless Wisdom Library — screenshot 1" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-100" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+1'">
             <img data-slide src="assets/library-2.png" alt="Timeless Wisdom Library — screenshot 2" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+2'">
             <img data-slide src="assets/library-3.png" alt="Timeless Wisdom Library — screenshot 3" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+3'">
@@ -587,17 +587,39 @@
           </div>
           <div class="p-6 flex flex-col">
             <h3 class="font-display text-xl font-semibold text-zinc-100">Timeless Wisdom Library</h3>
-            <p class="text-sm text-zinc-500 mb-4">Web-Based Digital Library &amp; Catalog System</p>
+            <p class="text-sm text-zinc-500 mb-4">Full-Stack Digital Library &amp; Borrowing Platform — "Za3bola Reads"</p>
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Python</span>
-              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Django</span>
-              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">REST Framework</span>
-              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">HTML / CSS</span>
+              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Django 6</span>
+              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Django REST Framework</span>
+              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">JWT Auth</span>
+              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">SQLite</span>
+              <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">JavaScript</span>
+            </div>
+            <div class="space-y-3 text-sm text-zinc-400 mb-5">
+              <p><span class="text-zinc-200 font-medium">Problem: </span>Library operations run on manual bookkeeping instead of a system that gives readers real-time visibility and gives admins control over the catalog.</p>
+              <p><span class="text-zinc-200 font-medium">Architecture: </span>A Django REST Framework backend exposes clean, versioned endpoints consumed by a JavaScript/HTML/CSS frontend, with SQLite as the relational store for users, books, and loan records and role-based access separating readers from admins.</p>
+              <p><span class="text-zinc-200 font-medium">Auth &amp; security: </span>JWT token-based authentication paired with Django's password-hashing auth mechanics keeps sessions stateless and secure across both reader and admin flows.</p>
             </div>
             <div class="space-y-3 text-sm text-zinc-400 mb-6">
-              <p><span class="text-zinc-200 font-medium">Problem: </span>Educational assets need structured cataloging, discovery, and borrowing with proper access control.</p>
-              <p><span class="text-zinc-200 font-medium">Architecture: </span>Django + REST backend with authenticated user sessions and search indexing.</p>
-              <p><span class="text-zinc-200 font-medium">Key features: </span>Full-text catalog search, user authentication, and a borrowing workflow.</p>
+              <div>
+                <p class="text-zinc-200 font-medium mb-1.5">Reader Experience</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Catalog Search &amp; Filter</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Borrow Requests</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Real-Time Loan Status</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Borrowing History</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-zinc-200 font-medium mb-1.5">Admin Dashboard</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Book / Category CRUD</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Inventory Counts</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Active Loan Oversight</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Overdue Tracking</span>
+                </div>
+              </div>
             </div>
             <div class="mt-auto flex flex-wrap gap-3 pt-2">
               <a href="https://github.com/mahmoudahmedl/TimelessWisdomLibrary.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
