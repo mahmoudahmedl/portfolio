@@ -85,6 +85,11 @@
   .img-zoom-wrap img { transition: transform .7s cubic-bezier(.2,.8,.2,1), filter .5s ease; }
   .img-zoom-wrap:hover img { transform: scale(1.08); filter: brightness(1.05) saturate(1.05); }
 
+  .gallery-slide { transition: opacity .45s ease, transform .7s cubic-bezier(.2,.8,.2,1), filter .5s ease; }
+  .gallery-nav { opacity: 0; transition: opacity .25s ease, border-color .25s ease, color .25s ease; }
+  .gallery:hover .gallery-nav, .gallery:focus-within .gallery-nav { opacity: 1; }
+  .gallery-dots [data-dot] { cursor: pointer; }
+
   .badge {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.72rem;
@@ -156,7 +161,7 @@
 <!-- ============ HERO ============ -->
 <section id="home" class="relative pt-40 pb-28 px-6 overflow-hidden">
   <div class="relative max-w-5xl mx-auto text-center flex flex-col items-center">
-    
+
     <!-- Top Status Badge -->
     <div class="fade-up inline-flex items-center gap-2 px-3 py-1 mb-8 rounded-full border border-zinc-800 bg-zinc-900/60 text-emerald-glow font-mono text-xs uppercase tracking-widest">
       <span class="relative flex h-2 w-2">
@@ -180,7 +185,7 @@
 
     <!-- Call To Action Buttons -->
     <div class="fade-up mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 w-full" style="animation-delay:.25s">
-      
+
       <!-- Email Button -->
       <a href="mailto:div.mahmoudl@gmail.com" class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg font-semibold text-sm shadow-glow-amber transition">
         <i data-lucide="mail" class="w-4 h-4"></i>
@@ -204,10 +209,10 @@
       </a>
 
       <!-- View Resume Button (View Only, No Download) -->
-<a 
-  href="assets/Mahmoud_Ahmed_Rashad_CV.pdf#toolbar=0&navpanes=0" 
-  target="_blank" 
-  rel="noopener noreferrer" 
+<a
+  href="assets/Mahmoud_Ahmed_Rashad_CV.pdf#toolbar=0&navpanes=0"
+  target="_blank"
+  rel="noopener noreferrer"
   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg font-semibold text-sm border border-zinc-700 text-zinc-200 hover:border-emerald-glow/60 hover:text-emerald-glow transition"
 >
   <i data-lucide="eye" class="w-4 h-4"></i>
@@ -370,8 +375,8 @@
           </div>
           <div class="space-y-3 text-sm text-zinc-400 mb-6">
             <p><span class="text-zinc-200 font-medium">Problem: </span>Grid-based games are usually rebuilt per rule set instead of sharing a core engine.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>Modular state management with extensible class hierarchies for pluggable rule variants.</p>
-            <p><span class="text-zinc-200 font-medium">Key features: </span>Standard Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Four-in-a-Row on one shared engine core.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>Modular state management with extensible class hierarchies built on the three OOP pillars — inheritance for shared board/rule behavior, polymorphism for interchangeable rule variants, and encapsulation to keep each game's internal state isolated.</p>
+            <p><span class="text-zinc-200 font-medium">Key features: </span>Standard Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Four-in-a-Row on one shared engine core, with new rule sets pluggable without touching existing game logic.</p>
           </div>
           <div class="mt-auto flex flex-wrap gap-3 pt-2">
             <a href="https://github.com/mahmoudahmedl/Board_Games.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
@@ -387,41 +392,45 @@
         </div>
         <div class="p-6 flex flex-col flex-1">
           <h3 class="font-display text-xl font-semibold text-zinc-100">Baby Photoshop</h3>
-          <p class="text-sm text-zinc-500 mb-4">C++ Console Image Processor — Low-Level Pixel Manipulation &amp; Image Processing Engine</p>
+          <p class="text-sm text-zinc-500 mb-4">C++ Multithreaded Image Processing Application — Low-Level Pixel Manipulation Engine</p>
           <div class="flex flex-wrap gap-2 mb-5">
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">C++</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">OOP</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Matrix Algorithms</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">File I/O</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Image Buffers</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">C++17/20</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">stb_image</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Kernel Convolution</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Memory Management</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">CLI</span>
           </div>
           <div class="space-y-3 text-sm text-zinc-400 mb-5">
-            <p><span class="text-zinc-200 font-medium">Problem: </span>Pixel-level image editing usually leans on heavy external libraries instead of understanding the math underneath.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>Modular OOP design built around <code class="font-mono text-zinc-300">Image</code> and <code class="font-mono text-zinc-300">Pixel</code> classes, with 15 custom mathematical algorithms operating directly on raw image buffers.</p>
+            <p><span class="text-zinc-200 font-medium">Problem: </span>Pixel-level image editing usually leans on heavy external libraries instead of understanding the math and memory layout underneath.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>Decodes PNG/JPEG/BMP files via <code class="font-mono text-zinc-300">stb_image</code> into raw contiguous pixel buffers, mapping every 2D coordinate to a 1D row-major index as <code class="font-mono text-zinc-300">(y·width + x)·channels + c</code>, then re-encodes the result with <code class="font-mono text-zinc-300">stb_image_write</code>.</p>
+            <p><span class="text-zinc-200 font-medium">Core algorithms: </span>3×3 kernel convolution for Gaussian blur, Sobel edge detection, and sharpening — with border pixels handled via clamping. Grayscale conversion uses the perceptual luminance weighting <code class="font-mono text-zinc-300">0.299R + 0.587G + 0.114B</code>, and geometric ops (rotate, flip, crop) relocate pixels directly in the buffer.</p>
+            <p><span class="text-zinc-200 font-medium">Safety &amp; memory: </span>Dynamic range clamping (0–255) prevents <code class="font-mono text-zinc-300">unsigned char</code> wrap-around during brightness/contrast math, and RAII-style cleanup (<code class="font-mono text-zinc-300">stbi_image_free</code>, matched <code class="font-mono text-zinc-300">new[]</code>/<code class="font-mono text-zinc-300">delete[]</code>) keeps batch runs leak-free.</p>
           </div>
           <div class="space-y-3 text-sm text-zinc-400 mb-6">
             <div>
               <p class="text-zinc-200 font-medium mb-1.5">Filters</p>
               <div class="flex flex-wrap gap-1.5">
-                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Grayscale</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Grayscale (Luminance)</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Black &amp; White</span>
-                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Detect Edges</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Sobel Edge Detection</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Invert</span>
-                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Blur</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Gaussian Blur</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Sharpen</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Purple Tint</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Television Effect</span>
               </div>
             </div>
             <div>
-              <p class="text-zinc-200 font-medium mb-1.5">Spatial Tools</p>
+              <p class="text-zinc-200 font-medium mb-1.5">Spatial &amp; Color Tools</p>
               <div class="flex flex-wrap gap-1.5">
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Crop</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Resize</span>
-                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Rotate</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Rotate 90/180/270°</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Flip H/V</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Merge</span>
                 <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Add Frame</span>
-                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Brightness</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Brightness / Contrast</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">RGB Channel Isolation</span>
               </div>
             </div>
           </div>
@@ -439,17 +448,18 @@
         </div>
         <div class="p-6 flex flex-col flex-1">
           <h3 class="font-display text-xl font-semibold text-zinc-100">Advanced Audio Player</h3>
-          <p class="text-sm text-zinc-500 mb-4">Cross-Platform Digital Audio Processing Application</p>
+          <p class="text-sm text-zinc-500 mb-4">Event-Driven Desktop Audio Playback Engine (JUCE)</p>
           <div class="flex flex-wrap gap-2 mb-5">
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">C++</span>
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">JUCE</span>
-            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Audio DSP</span>
-            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">OOP Design</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Real-Time Audio Thread</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Event-Driven UI</span>
           </div>
-          <div class="space-y-3 text-sm text-zinc-400 mb-6">
+          <div class="space-y-3 text-sm text-zinc-400 mb-5">
             <p><span class="text-zinc-200 font-medium">Problem: </span>Lightweight, extensible audio playback with real-time control is rarely open or simple to extend.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>JUCE-based OOP structure separating playback engine, DSP nodes, and UI.</p>
-            <p><span class="text-zinc-200 font-medium">Key features: </span>Waveform rendering, real-time gain/pitch nodes, and persistent playlist state.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>An event-driven <code class="font-mono text-zinc-300">MainComponent</code> (extending <code class="font-mono text-zinc-300">juce::AudioAppComponent</code>) owns the pipeline: <code class="font-mono text-zinc-300">AudioFormatManager</code> registers decoders, an <code class="font-mono text-zinc-300">AudioFormatReader</code> parses the file, an <code class="font-mono text-zinc-300">AudioFormatReaderSource</code> streams it without loading the whole file into memory, and <code class="font-mono text-zinc-300">AudioTransportSource</code> drives playback, position, and gain.</p>
+            <p><span class="text-zinc-200 font-medium">Real-time pipeline: </span>Playback runs on a dedicated audio thread through JUCE's three required callbacks — <code class="font-mono text-zinc-300">prepareToPlay()</code> sets up buffers when the device initializes, <code class="font-mono text-zinc-300">getNextAudioBlock()</code> pulls PCM samples from the transport source on every audio callback, and <code class="font-mono text-zinc-300">releaseResources()</code> frees buffers on stop.</p>
+            <p><span class="text-zinc-200 font-medium">UI &amp; controls: </span>An async <code class="font-mono text-zinc-300">FileChooser</code> loads files without blocking the GUI thread; Restart/Stop map to <code class="font-mono text-zinc-300">transportSource.start()/stop()</code> with position reset, and the volume slider's <code class="font-mono text-zinc-300">sliderValueChanged()</code> callback feeds directly into <code class="font-mono text-zinc-300">transportSource.setGain()</code>.</p>
           </div>
           <div class="mt-auto flex flex-wrap gap-3 pt-2">
             <a href="https://github.com/Blobox8/Assignment-2-JUCE-Project.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
@@ -483,11 +493,76 @@
         </div>
       </article>
 
+      <!-- Project 4.5 : El-Halawany Bakery POS System -->
+      <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col">
+        <div class="img-zoom-wrap h-48">
+          <img src="assets/bakery-pos.png" alt="El-Halawany Bakery POS System Preview" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Bakery+POS'">
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-display text-xl font-semibold text-zinc-100">El-Halawany Bakery POS System</h3>
+          <p class="text-sm text-zinc-500 mb-4">Enterprise Cross-Platform Point-of-Sale &amp; Inventory Desktop App</p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Tauri (Rust)</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">React</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">TypeScript</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Tailwind CSS</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">SQLite</span>
+          </div>
+          <div class="space-y-3 text-sm text-zinc-400 mb-5">
+            <p><span class="text-zinc-200 font-medium">Problem: </span>Traditional POS systems are often resource-heavy, cloud-dependent, and slow during peak hours, with poor native hardware support.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>Tauri (Rust) core for a lightweight, native cross-platform footprint (~15–20MB RAM), paired with a type-safe React/TypeScript UI and an offline-first SQLite data layer via <code class="font-mono text-zinc-300">tauri-plugin-sql</code>.</p>
+          </div>
+          <div class="space-y-3 text-sm text-zinc-400 mb-6">
+            <div>
+              <p class="text-zinc-200 font-medium mb-1.5">Cashier &amp; Checkout</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Real-Time Cart Calc</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Multi-Tax / Discounts</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Receipt Printer I/O</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Barcode Lookup</span>
+              </div>
+            </div>
+            <div>
+              <p class="text-zinc-200 font-medium mb-1.5">Data &amp; Admin</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Offline-First SQLite</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">CRUD Data Layer</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Revenue Dashboards</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Stock Alerts</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-auto flex flex-wrap gap-3 pt-2">
+            <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
+            <!-- <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-emerald-glow/30 text-emerald-glow hover:bg-emerald-glow/10 transition"><i data-lucide="external-link" class="w-3.5 h-3.5"></i> Live Demo</a> -->
+          </div>
+        </div>
+      </article>
+
       <!-- Project 5 : Timeless Wisdom Library -->
       <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col md:col-span-2">
         <div class="grid md:grid-cols-2">
-          <div class="img-zoom-wrap h-48 md:h-full">
-            <img src="assets/library.png" alt="Library Web App Preview" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Timeless+Wisdom+Library'">
+          <div class="gallery img-zoom-wrap h-48 md:h-full relative" data-gallery="library" data-current="0">
+            <img data-slide src="assets/library-1.png" alt="Timeless Wisdom Library — screenshot 1" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-100" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+1'">
+            <img data-slide src="assets/library-2.png" alt="Timeless Wisdom Library — screenshot 2" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+2'">
+            <img data-slide src="assets/library-3.png" alt="Timeless Wisdom Library — screenshot 3" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+3'">
+            <img data-slide src="assets/library-4.png" alt="Timeless Wisdom Library — screenshot 4" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+4'">
+            <img data-slide src="assets/library-5.png" alt="Timeless Wisdom Library — screenshot 5" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+5'">
+            <img data-slide src="assets/library-6.png" alt="Timeless Wisdom Library — screenshot 6" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+6'">
+            <img data-slide src="assets/library-7.png" alt="Timeless Wisdom Library — screenshot 7" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+7'">
+            <img data-slide src="assets/library-8.png" alt="Timeless Wisdom Library — screenshot 8" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+8'">
+            <img data-slide src="assets/library-9.png" alt="Timeless Wisdom Library — screenshot 9" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+9'">
+
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('library', -1)" aria-label="Previous image" class="gallery-nav absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('library', 1)" aria-label="Next image" class="gallery-nav absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+
+            <div class="gallery-counter absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-zinc-950/70 border border-zinc-800 badge text-zinc-300">
+              <span data-counter-current>1</span> / <span data-counter-total>9</span>
+            </div>
           </div>
           <div class="p-6 flex flex-col">
             <h3 class="font-display text-xl font-semibold text-zinc-100">Timeless Wisdom Library</h3>
@@ -516,7 +591,6 @@
 </section>
 
 <!-- ============ CONTACT ============ -->
-<<!-- ============ CONTACT ============ -->
 <section id="contact" class="px-6 py-24 border-t border-zinc-900">
   <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
     <div>
@@ -580,7 +654,7 @@
         <label class="block text-sm text-zinc-400 mb-2" for="message">Message</label>
         <textarea id="message" name="message" rows="4" required class="w-full rounded-md bg-zinc-950 border border-zinc-800 px-4 py-2.5 text-sm text-zinc-200 focus:border-amber-glow/60 transition resize-none" placeholder="What are you working on?"></textarea>
       </div>
-      
+
       <button type="submit" id="submit-btn" class="btn-primary w-full py-2.5 rounded-md font-semibold text-sm transition">
         Send Message
       </button>
@@ -604,7 +678,7 @@
     status.textContent = "";
 
     const data = new FormData(e.target);
-    
+
     try {
       const response = await fetch(e.target.action, {
         method: form.method,
@@ -640,10 +714,9 @@
   <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-600">
     <p>&copy; <span id="year"></span> Mahmoud Ahmed Rashad. Built with intent.</p>
     <div class="flex items-center gap-4">
-      
-      <a href="mailto:div.mahmoudl@gmail.com" class="hover:text-zinc-300 transition"<i data-lucide="mail" class="w-4 h-4"></i></a>
+      <a href="mailto:div.mahmoudl@gmail.com" class="hover:text-zinc-300 transition"><i data-lucide="mail" class="w-4 h-4"></i></a>
       <a href="https://github.com/mahmoudahmedl" target="_blank" rel="noopener" class="hover:text-zinc-300 transition"><i data-lucide="github" class="w-4 h-4"></i></a>
-      <a href="www.linkedin.com/in/mahmoudahmedl" target="_blank" rel="noopener" class="hover:text-zinc-300 transition"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+      <a href="https://www.linkedin.com/in/mahmoudahmedl" target="_blank" rel="noopener" class="hover:text-zinc-300 transition"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
     </div>
   </div>
 </footer>
@@ -688,6 +761,42 @@
 
   function handleModalKeydown(e) {
     if (e.key === 'Escape') closeMediaModal();
+  }
+
+  // ---- Project image galleries (multi-image cards) ----
+  function updateGallerySlide(container, index) {
+    const slides = container.querySelectorAll('[data-slide]');
+    const dots = container.querySelectorAll('[data-dot]');
+    const count = slides.length;
+    const next = ((index % count) + count) % count;
+
+    slides.forEach((img, i) => {
+      img.classList.toggle('opacity-100', i === next);
+      img.classList.toggle('opacity-0', i !== next);
+    });
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('bg-amber-glow', i === next);
+      dot.classList.toggle('bg-zinc-600', i !== next);
+    });
+    const counterCurrent = container.querySelector('[data-counter-current]');
+    const counterTotal = container.querySelector('[data-counter-total]');
+    if (counterCurrent) counterCurrent.textContent = next + 1;
+    if (counterTotal) counterTotal.textContent = count;
+
+    container.dataset.current = String(next);
+  }
+
+  function changeGallerySlide(galleryId, direction) {
+    const container = document.querySelector(`[data-gallery="${galleryId}"]`);
+    if (!container) return;
+    const current = parseInt(container.dataset.current || '0', 10);
+    updateGallerySlide(container, current + direction);
+  }
+
+  function goToGallerySlide(galleryId, index) {
+    const container = document.querySelector(`[data-gallery="${galleryId}"]`);
+    if (!container) return;
+    updateGallerySlide(container, index);
   }
 </script>
 </body>
