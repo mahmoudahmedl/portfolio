@@ -339,18 +339,41 @@
           <img src="assets/masroofy.png" alt="Masroofy Preview" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Masroofy'">
         </div>
         <div class="p-6 flex flex-col flex-1">
-          <h3 class="font-display text-xl font-semibold text-zinc-100">Masroofy</h3>
-          <p class="text-sm text-zinc-500 mb-4">Desktop Financial &amp; Expense Management System</p>
+          <h3 class="font-display text-xl font-semibold text-zinc-100">Masroofy <span class="text-zinc-500 font-normal">(مصروفي)</span></h3>
+          <p class="text-sm text-zinc-500 mb-4">Offline Micro-Budgeting App for Egyptian College Students — Android</p>
           <div class="flex flex-wrap gap-2 mb-5">
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Java</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Android</span>
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">SQLite</span>
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">MVC / MVVM</span>
             <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">PlantUML</span>
+            <span class="badge px-2.5 py-1 rounded border border-amber-glow/25 text-amber-glow">Offline-First</span>
+          </div>
+          <div class="space-y-3 text-sm text-zinc-400 mb-5">
+            <p><span class="text-zinc-200 font-medium">Problem: </span>Students managing a fixed daily/weekly/monthly cash allowance in EGP fall back on notebooks or generic note apps — no internet or banking API integration is needed, just a light, friction-free way to know what's safe to spend today.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>MVC/MVVM decouples UI from business logic, with an on-device SQLite relational database handling all persistence — every record stays local, offline-first, with no financial data ever leaving the device. Data flows and schema were modeled in PlantUML before implementation.</p>
+            <p><span class="text-zinc-200 font-medium">Budgeting engine: </span>A cycle is defined by a total allowance plus a start/end date, giving an initial Safe Daily Limit of <code class="font-mono text-zinc-300">Total Budget ÷ Duration</code>. Every logged expense triggers a live recalculation — <code class="font-mono text-zinc-300">Remaining Allowance ÷ Remaining Days</code> — so surplus from a light-spending day rolls forward as extra room, and a deficit from overspending tightens the limit for every day left in the cycle.</p>
+            <p><span class="text-zinc-200 font-medium">Performance target: </span>Expenses log in 3 taps or fewer, with dashboard and limit recalculations completing in under 1 second.</p>
           </div>
           <div class="space-y-3 text-sm text-zinc-400 mb-6">
-            <p><span class="text-zinc-200 font-medium">Problem: </span>Manual expense tracking is error-prone and lacks financial insight over time.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>Strict relational schema with local SQLite persistence, decoupled UI/business logic via MVC/MVVM.</p>
-            <p><span class="text-zinc-200 font-medium">Key features: </span>Budget tracking, categorized transactions, and reporting modeled with PlantUML before implementation.</p>
+            <div>
+              <p class="text-zinc-200 font-medium mb-1.5">Budgeting &amp; Insights</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Cycle Setup &amp; Reset</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Dynamic Daily Limit</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Surplus / Deficit Rollover</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Category Pie Chart</span>
+              </div>
+            </div>
+            <div>
+              <p class="text-zinc-200 font-medium mb-1.5">UX &amp; Security</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">3-Tap Expense Logging</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">80% Threshold Alert</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Budget-Exhausted Alert</span>
+                <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Local 4-Digit PIN</span>
+              </div>
+            </div>
           </div>
           <div class="mt-auto flex flex-wrap gap-3 pt-2">
             <a href="https://github.com/mahmoudahmedl/SWE_Masroofy.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
@@ -366,17 +389,30 @@
         </div>
         <div class="p-6 flex flex-col flex-1">
           <h3 class="font-display text-xl font-semibold text-zinc-100">Tactical Game Engine</h3>
-          <p class="text-sm text-zinc-500 mb-4">Multi-Variant Interactive Grid Game Engine</p>
+          <p class="text-sm text-zinc-500 mb-4">Modular C++ Engine for Grid-Based Strategy Games &amp; Tic-Tac-Toe Variants</p>
           <div class="flex flex-wrap gap-2 mb-5">
             <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">C++</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">OOP Architecture</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Data Structures</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Polymorphic Systems</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Polymorphism</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Queue (FIFO)</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">CMake</span>
+            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Doxygen</span>
+          </div>
+          <div class="space-y-3 text-sm text-zinc-400 mb-5">
+            <p><span class="text-zinc-200 font-medium">Problem: </span>Grid-based games are usually rebuilt per rule set instead of sharing a core engine.</p>
+            <p><span class="text-zinc-200 font-medium">Architecture: </span>Built around the four OOP pillars — abstraction, inheritance, encapsulation, and polymorphism — to fully decouple the general game execution loop from each game's individual rules, so new variants plug in without touching existing logic.</p>
+            <p><span class="text-zinc-200 font-medium">State tracking: </span>A FIFO queue drives dynamic, history-dependent board states — most notably in Infinity Tic-Tac-Toe, where a player's 4th mark automatically evicts their oldest one from the front of the queue, capping each side at 3 active marks.</p>
+            <p><span class="text-zinc-200 font-medium">Tooling: </span>Modular compilation managed with CMake, with the codebase documented end-to-end via Doxygen.</p>
           </div>
           <div class="space-y-3 text-sm text-zinc-400 mb-6">
-            <p><span class="text-zinc-200 font-medium">Problem: </span>Grid-based games are usually rebuilt per rule set instead of sharing a core engine.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>Modular state management with extensible class hierarchies built on the three OOP pillars — inheritance for shared board/rule behavior, polymorphism for interchangeable rule variants, and encapsulation to keep each game's internal state isolated.</p>
-            <p><span class="text-zinc-200 font-medium">Key features: </span>Standard Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Four-in-a-Row on one shared engine core, with new rule sets pluggable without touching existing game logic.</p>
+            <p class="text-zinc-200 font-medium mb-1.5">Supported Games &amp; Variants</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Classic 3×3 Tic-Tac-Toe</span>
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Infinity Tic-Tac-Toe</span>
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Pyramid Tic-Tac-Toe</span>
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Numerical Tic-Tac-Toe</span>
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Connect 4</span>
+              <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Memory Game</span>
+            </div>
           </div>
           <div class="mt-auto flex flex-wrap gap-3 pt-2">
             <a href="https://github.com/mahmoudahmedl/Board_Games.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
@@ -469,26 +505,72 @@
       </article>
 
       <!-- Project 4 : Database Management GUI -->
-      <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col">
-        <div class="img-zoom-wrap h-48">
-          <img src="assets/db-gui.png" alt="Database GUI Preview" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+Manager'">
-        </div>
-        <div class="p-6 flex flex-col flex-1">
-          <h3 class="font-display text-xl font-semibold text-zinc-100">Database Management GUI &amp; Simulator</h3>
-          <p class="text-sm text-zinc-500 mb-4">Interactive Database Management Tool</p>
-          <div class="flex flex-wrap gap-2 mb-5">
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Python</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Tkinter / Web APIs</span>
-            <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Query Processing</span>
+      <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col md:col-span-2">
+        <div class="max-w-3xl mx-auto w-full">
+          <div class="gallery img-zoom-wrap aspect-video relative" data-gallery="dbms" data-current="0">
+            <img data-slide src="assets/db-gui-1.png" alt="Smart Workspace Hub — Filter Workspaces" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-100" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+GUI+1'">
+            <img data-slide src="assets/db-gui-2.png" alt="Smart Workspace Hub — Make Reservation" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=DB+GUI+2'">
+            <img data-slide src="assets/db-gui-3.png" alt="Smart Workspace Hub — All Equipment" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+GUI+3'">
+            <img data-slide src="assets/db-gui-4.png" alt="Smart Workspace Hub — All Urban Hubs" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=DB+GUI+4'">
+            <img data-slide src="assets/db-gui-5.png" alt="Smart Workspace Hub — Inquiry Queries" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+GUI+5'">
+            <img data-slide src="assets/db-gui-6.png" alt="Smart Workspace Hub — Dashboard" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=DB+GUI+6'">
+            <img data-slide src="assets/db-gui-7.png" alt="Smart Workspace Hub — Register Member" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+GUI+7'">
+            <img data-slide src="assets/db-gui-8.png" alt="Smart Workspace Hub — Update Member" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=DB+GUI+8'">
+            <img data-slide src="assets/db-gui-9.png" alt="Smart Workspace Hub — Delete Member" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=DB+GUI+9'">
+            <img data-slide src="assets/db-gui-10.png" alt="Smart Workspace Hub — All Workspaces" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=DB+GUI+10'">
+
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('dbms', -1)" aria-label="Previous image" class="gallery-nav absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('dbms', 1)" aria-label="Next image" class="gallery-nav absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+
+            <div class="gallery-counter absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-zinc-950/70 border border-zinc-800 badge text-zinc-300">
+              <span data-counter-current>1</span> / <span data-counter-total>10</span>
+            </div>
           </div>
-          <div class="space-y-3 text-sm text-zinc-400 mb-6">
-            <p><span class="text-zinc-200 font-medium">Problem: </span>Running and understanding raw database operations is unapproachable without tooling.</p>
-            <p><span class="text-zinc-200 font-medium">Architecture: </span>Local interface layer wired directly to a query-processing backend.</p>
-            <p><span class="text-zinc-200 font-medium">Key features: </span>Dynamic CRUD workflows, live record querying, and real-time query parsing feedback.</p>
-          </div>
-          <div class="mt-auto flex flex-wrap gap-3 pt-2">
-            <a href="https://github.com/mahmoudahmedl/DB_Management_Server.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
-            <!-- <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-amber-glow/30 text-amber-glow hover:bg-amber-glow/10 transition"><i data-lucide="external-link" class="w-3.5 h-3.5"></i> Live Demo</a> -->
+          <div class="p-6 flex flex-col">
+            <h3 class="font-display text-xl font-semibold text-zinc-100">Smart Corporate Workspace &amp; Resource Hub</h3>
+            <p class="text-sm text-zinc-500 mb-4">Desktop Database Management GUI &amp; Corporate Resource Simulator</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Python</span>
+              <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Desktop GUI</span>
+              <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">SQL</span>
+              <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">CRUD</span>
+              <span class="badge px-2.5 py-1 rounded border border-emerald-glow/25 text-emerald-glow">Analytical Queries</span>
+            </div>
+            <div class="space-y-3 text-sm text-zinc-400 mb-5">
+              <p><span class="text-zinc-200 font-medium">Problem: </span>Managing shared corporate resources — desks, meeting rooms, equipment — across multiple office hubs is unwieldy without a single system tying members, bookings, and inventory together.</p>
+              <p><span class="text-zinc-200 font-medium">Architecture: </span>A dark-mode desktop client organizes the domain into five modules — Members, Workspaces, Reservations, Equipment, and Hubs — each backed by full CRUD screens (register/view/update/delete) wired to a relational schema of members, workspaces, reservations, equipment, and hub location records.</p>
+              <p><span class="text-zinc-200 font-medium">Dashboard: </span>A landing overview surfaces live counts across members, workspaces, reservations, and hubs, plus a recent-reservations table joining member, workspace, hub, date, and status in one view.</p>
+              <p><span class="text-zinc-200 font-medium">Analytical layer: </span>A dedicated Inquiry Queries panel runs six pre-built analytical queries (Q1–Q6) — most-booked workspace type, hubs with no bookings, equipment variety per hub, inactive members, equipment-per-hub breakdowns, and member usage hours — each rendered as its own result table.</p>
+            </div>
+            <div class="space-y-3 text-sm text-zinc-400 mb-6">
+              <div>
+                <p class="text-zinc-200 font-medium mb-1.5">Core Modules</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Members (CRUD)</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Workspaces + Filtering</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Reservations + Status</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Equipment Inventory</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Multi-Hub Locations</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-zinc-200 font-medium mb-1.5">Reporting &amp; Safety</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Q1–Q6 Analytical Queries</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Live Dashboard Counters</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Cascade-Delete Warnings</span>
+                  <span class="badge px-2 py-1 rounded border border-zinc-800 text-zinc-400">Hub &amp; Workspace Search</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-auto flex flex-wrap gap-3 pt-2">
+              <a href="https://github.com/mahmoudahmedl/DB_Management_Server.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
+              <!-- <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-amber-glow/30 text-amber-glow hover:bg-amber-glow/10 transition"><i data-lucide="external-link" class="w-3.5 h-3.5"></i> Live Demo</a> -->
+            </div>
           </div>
         </div>
       </article>
@@ -554,7 +636,7 @@
             </div>
           </div>
           <div class="mt-auto flex flex-wrap gap-3 pt-2">
-            <a href="https://github.com/mahmoudahmedl/bakery_POS.git" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
+            <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-zinc-700 text-zinc-300 hover:border-zinc-500 transition"><i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo</a>
             <!-- <a href="#" class="inline-flex items-center gap-1.5 badge px-3 py-2 rounded-md border border-emerald-glow/30 text-emerald-glow hover:bg-emerald-glow/10 transition"><i data-lucide="external-link" class="w-3.5 h-3.5"></i> Live Demo</a> -->
           </div>
         </div>
@@ -573,7 +655,6 @@
             <img data-slide src="assets/library-7.png" alt="Timeless Wisdom Library — screenshot 7" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+7'">
             <img data-slide src="assets/library-8.png" alt="Timeless Wisdom Library — screenshot 8" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Library+8'">
             <img data-slide src="assets/library-9.png" alt="Timeless Wisdom Library — screenshot 9" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+9'">
-            <img data-slide src="assets/library-10.png" alt="Timeless Wisdom Library — screenshot 10" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Library+10'">
 
             <button type="button" onclick="event.stopPropagation(); changeGallerySlide('library', -1)" aria-label="Previous image" class="gallery-nav absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
               <i data-lucide="chevron-left" class="w-4 h-4"></i>
