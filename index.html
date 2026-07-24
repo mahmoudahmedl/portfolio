@@ -495,20 +495,22 @@
 
       <!-- Project 4.5 : El-Halawany Bakery POS System -->
       <article class="card-hover rounded-xl border border-zinc-800 bg-panel/60 overflow-hidden flex flex-col">
-        <div class="gallery img-zoom-wrap h-48 relative" data-gallery="pos" data-current="0">
-          <img data-slide src="assets/bakery-pos-1.png" alt="El-Halawany Bakery POS — screenshot 1" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-100" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Bakery+POS+1'">
-          <img data-slide src="assets/bakery-pos-2.png" alt="El-Halawany Bakery POS — screenshot 2" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/34d399?text=Bakery+POS+2'">
-          <img data-slide src="assets/bakery-pos-3.png" alt="El-Halawany Bakery POS — screenshot 3" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/800x450/0d1220/e6b35c?text=Bakery+POS+3'">
+        <div class="flex justify-center pt-6 pb-4 px-6 bg-zinc-950/40">
+          <div class="gallery img-zoom-wrap relative w-40 sm:w-44 aspect-[9/16] rounded-lg overflow-hidden border border-zinc-800 shadow-lg" data-gallery="pos" data-current="0">
+            <img data-slide src="assets/bakery-pos-1.png" alt="El-Halawany Bakery POS — screenshot 1" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-100" onerror="this.src='https://placehold.co/450x800/0d1220/e6b35c?text=Bakery+POS+1'">
+            <img data-slide src="assets/bakery-pos-2.png" alt="El-Halawany Bakery POS — screenshot 2" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/450x800/0d1220/34d399?text=Bakery+POS+2'">
+            <img data-slide src="assets/bakery-pos-3.png" alt="El-Halawany Bakery POS — screenshot 3" class="gallery-slide w-full h-full object-cover absolute inset-0 opacity-0" onerror="this.src='https://placehold.co/450x800/0d1220/e6b35c?text=Bakery+POS+3'">
 
-          <button type="button" onclick="event.stopPropagation(); changeGallerySlide('pos', -1)" aria-label="Previous image" class="gallery-nav absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button type="button" onclick="event.stopPropagation(); changeGallerySlide('pos', 1)" aria-label="Next image" class="gallery-nav absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('pos', -1)" aria-label="Previous image" class="gallery-nav absolute left-1.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+            </button>
+            <button type="button" onclick="event.stopPropagation(); changeGallerySlide('pos', 1)" aria-label="Next image" class="gallery-nav absolute right-1.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-zinc-950/70 border border-zinc-700 text-zinc-200 flex items-center justify-center hover:border-amber-glow/60 hover:text-amber-glow transition">
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
 
-          <div class="gallery-counter absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-zinc-950/70 border border-zinc-800 badge text-zinc-300">
-            <span data-counter-current>1</span> / <span data-counter-total>3</span>
+            <div class="gallery-counter absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded-full bg-zinc-950/70 border border-zinc-800 badge text-[0.65rem] text-zinc-300">
+              <span data-counter-current>1</span> / <span data-counter-total>3</span>
+            </div>
           </div>
         </div>
         <div class="p-6 flex flex-col flex-1">
